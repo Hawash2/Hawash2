@@ -13,7 +13,7 @@
 - 💼 I lead **IT & Digital Transformation** at **Style Team Lighting**, driving ERP adoption, infrastructure, and business applications.
 - 🛠️ I also run a services practice building **websites, custom software, and ERP/CRM solutions** for businesses.
 - 🔌 I enjoy connecting systems together — payment gateways, email, ERPs, and e-commerce — so data flows without manual work.
-- 🌱 Currently focused on **Odoo**, **WooCommerce**, and **cross-platform apps** (Electron & React Native).
+- 🌱 Currently focused on **Odoo**, **WooCommerce**, and **full-stack development** (Node.js, React, and more).
 
 ---
 
@@ -50,19 +50,9 @@
 
 ---
 
-### 📈 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
----
-
 ### 📫 Let's connect
 
-- 📧 Email: [m.hawash@styleteamlighting.com](mailto:m.hawash@styleteamlighting.com)
-- 💼 LinkedIn: [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
-- 🌐 Website: [your-website.com](https://your-website.com)
+- 📧 Email: [inthawash33@gmail.com](mailto:inthawash33@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/mahmoud-hawash2](https://www.linkedin.com/in/mahmoud-hawash2/)
 
 > Open to projects in ERP, e-commerce, integrations, and custom software — feel free to reach out!
